@@ -1,4 +1,4 @@
-- After you downloaded Clipboard-Saver and extracted it to your desired folder ( e.g. `C:\Program Files\Clipboard-Saver` )
+- After you downloaded Clipboard-Saver and extracted it to your desired location ( e.g. `C:\Program Files\Clipboard-Saver` )
 
     ![image](https://user-images.githubusercontent.com/48928433/176705690-220b6383-5fde-430c-a58f-7f82df54f848.png)
 
